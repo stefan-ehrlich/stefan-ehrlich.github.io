@@ -18,7 +18,7 @@ ninja.data = [{
           },
         },{id: "nav-teaching",
           title: "teaching",
-          description: "Courses at HHN + Open final theses.",
+          description: "",
           section: "Navigation",
           handler: () => {
             window.location.href = "/teaching/";
