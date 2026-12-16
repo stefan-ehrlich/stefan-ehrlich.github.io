@@ -20,9 +20,6 @@ Professor for Human-Centered AI and Clinical Decision Support Systems (since 09/
 
 My research focuses on human-centered and co-adaptive artificial intelligence for healthcare, with an emphasis on human-AI knowledge mining, clinical world models, and multimodal intelligent systems that support clinical reasoning, collaborative decision-making, and real-world assistance.
 
-My research interests lie at the intersection of human-centered artificial intelligence, medical AI, robotics, and neurotechnologies. I am equally dedicated to teaching and mentoring, with a strong focus on connecting fundamental concepts with real-world applications.
-
-
 ### Research Interests
 * Human-Centered & Co-Adaptive AI
 * Medical AI & Clinical Decision Support
