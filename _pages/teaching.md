@@ -2,12 +2,12 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: Courses at HHN + Open final theses.
+description: 
 nav: true
 nav_order: 3
 ---
 
-Planned Teaching in Sommer Semester 2027:
+Planned Teaching in Summer Semester 2027:
 
 * *Decision Support Systems* (**NEW**, Medizinische Informatik Bachelor, in German)
 * *Human-Centered Artificial Intelligence* (**NEW**, Medizinische Informatik Bachelor, in German)
