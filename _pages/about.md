@@ -6,7 +6,7 @@ subtitle: <a href='/assets/pdf/2025_SceneUnderstanding.pdf'>Human-Centered AI</a
 
 profile:
   align: right
-  image: google_scholar.jpg
+  image: se_3.jpg
   image_circular: false # crops the image to make it circular
 
 
